@@ -16,7 +16,7 @@
 html{scroll-behavior:smooth}
 body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;line-height:1.6}
 
-/* ── SCROLL REVEAL ── */
+/* ────── SCROLL REVEAL ────── */
 .reveal{opacity:0;transform:translateY(48px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
 .reveal.visible{opacity:1;transform:none}
 .reveal-left{opacity:0;transform:translateX(-60px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
@@ -28,7 +28,7 @@ body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--text);ove
 .stagger-1{transition-delay:.1s}.stagger-2{transition-delay:.2s}.stagger-3{transition-delay:.3s}
 .stagger-4{transition-delay:.4s}.stagger-5{transition-delay:.5s}.stagger-6{transition-delay:.6s}
 
-/* ── UTILS ── */
+/* ────── UTILS ────── */
 .container{max-width:1100px;margin:0 auto;padding:0 24px}
 .orange{color:var(--orange)}
 .tag{display:inline-flex;align-items:center;gap:6px;background:rgba(249,115,22,.1);color:var(--orange);border:1px solid rgba(249,115,22,.25);border-radius:100px;padding:6px 16px;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:20px}
@@ -42,10 +42,10 @@ body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--text);ove
 .btn-lg{font-size:18px;padding:20px 48px;border-radius:12px}
 section{padding:100px 0}
 
-/* ── CANVAS PARTICLES ── */
+/* ────── CANVAS PARTICLES ────── */
 #particles{position:absolute;inset:0;pointer-events:none;z-index:0}
 
-/* ── NAV ── */
+/* ────── NAV ────── */
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0;transition:background .3s,border .3s}
 nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.06)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;max-width:1200px;margin:0 auto}
@@ -56,7 +56,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .nav-links a:hover{color:var(--white)}
 .nav-cta{font-size:14px;padding:11px 24px;border-radius:8px}
 
-/* ── HERO ── */
+/* ────── HERO ────── */
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:var(--dark);padding:120px 24px 80px}
 .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(249,115,22,.12) 0%,transparent 70%);pointer-events:none}
 .hero-bg2{position:absolute;inset:0;background:radial-gradient(ellipse 40% 40% at 80% 80%,rgba(249,115,22,.06) 0%,transparent 60%);pointer-events:none}
@@ -77,7 +77,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes scrollBounce{0%,100%{transform:rotate(45deg) translateY(0)}50%{transform:rotate(45deg) translateY(6px)}}
 
-/* ── STATS ── */
+/* ────── STATS ────── */
 .stats-bar{background:var(--dark2);border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);padding:64px 0;overflow:hidden}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .stat-item{text-align:center;padding:24px 32px;position:relative}
@@ -85,7 +85,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .stat-num{font-size:clamp(44px,5vw,64px);font-weight:900;line-height:1;background:linear-gradient(135deg,#F97316,#FCD34D);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .stat-label{font-size:14px;color:var(--muted);margin-top:8px;max-width:160px;margin-left:auto;margin-right:auto}
 
-/* ── PROBLEM ── */
+/* ────── PROBLEM ────── */
 .problem{background:var(--dark);padding:100px 0}
 .problem h2{font-size:clamp(32px,4vw,52px);font-weight:900;text-align:center;letter-spacing:-1.5px;margin-bottom:16px;line-height:1.1}
 .problem-sub{text-align:center;color:var(--muted);font-size:18px;margin-bottom:64px}
@@ -99,7 +99,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .problem-card p{color:var(--muted);font-size:15px;line-height:1.6}
 .problem-card .loss{color:#ef4444;font-weight:800;font-size:20px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(239,68,68,.15)}
 
-/* ── RESEARCH ── */
+/* ────── RESEARCH ────── */
 .research{background:var(--dark2)}
 .research h2{font-size:clamp(32px,4vw,52px);font-weight:900;text-align:center;letter-spacing:-1.5px;margin-bottom:12px;line-height:1.1}
 .research-sub{text-align:center;color:var(--muted);margin-bottom:64px;font-size:18px}
@@ -112,7 +112,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .research-card p{color:var(--muted);font-size:14px;line-height:1.6}
 .research-card .source{font-size:11px;color:#444;margin-top:16px;font-style:italic}
 
-/* ── FOLLOW UP ── */
+/* ────── FOLLOW UP ────── */
 .followup{background:var(--dark)}
 .followup-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .followup h2{font-size:clamp(30px,3.5vw,46px);font-weight:900;margin-bottom:20px;letter-spacing:-1px;line-height:1.1}
@@ -127,7 +127,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .followup-box .sub2{color:var(--muted);font-size:14px}
 .followup-divider{height:1px;background:rgba(255,255,255,.07);margin:32px 0}
 
-/* ── FEATURES ── */
+/* ────── FEATURES ────── */
 .features{background:linear-gradient(180deg,var(--dark2) 0%,var(--dark) 100%)}
 .features h2{font-size:clamp(32px,4vw,52px);font-weight:900;text-align:center;letter-spacing:-1.5px;margin-bottom:12px;line-height:1.1}
 .features-sub{text-align:center;color:var(--muted);margin-bottom:64px;font-size:18px}
@@ -143,7 +143,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .feat-card.coming{border-color:rgba(249,115,22,.2);background:rgba(249,115,22,.04)}
 .coming-tag{display:inline-block;background:linear-gradient(135deg,var(--orange),var(--orange2));color:#fff;font-size:10px;font-weight:700;padding:3px 10px;border-radius:6px;text-transform:uppercase;margin-bottom:12px;letter-spacing:.5px}
 
-/* ── AI SECTION ── */
+/* ────── AI SECTION ────── */
 .ai-section{position:relative;overflow:hidden;padding:120px 0;text-align:center;background:var(--dark)}
 .ai-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(249,115,22,.08) 0%,transparent 70%)}
 .ai-grid-overlay{position:absolute;inset:0;background-image:linear-gradient(rgba(249,115,22,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(249,115,22,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,black 30%,transparent 80%)}
@@ -155,7 +155,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .pulse-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);animation:pulse 1.5s infinite}
 @keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(249,115,22,.4)}50%{opacity:.7;box-shadow:0 0 0 6px rgba(249,115,22,0)}}
 
-/* ── PRICING ── */
+/* ────── PRICING ────── */
 .pricing{background:var(--dark2)}
 .pricing h2{font-size:clamp(32px,4vw,52px);font-weight:900;text-align:center;letter-spacing:-1.5px;margin-bottom:12px;line-height:1.1}
 .pricing-sub{text-align:center;color:var(--muted);margin-bottom:64px;font-size:18px}
@@ -176,7 +176,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .plan-features li::before{content:'✓';color:var(--orange);font-weight:700;flex-shrink:0}
 .plan-btn{display:block;text-align:center}
 
-/* ── GUARANTEE ── */
+/* ────── GUARANTEE ────── */
 .guarantee{background:var(--dark);padding:100px 0;text-align:center}
 .guarantee-box{background:var(--dark3);border:1px solid rgba(255,255,255,.07);border-radius:28px;padding:64px;max-width:720px;margin:0 auto;position:relative;overflow:hidden}
 .guarantee-box::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:400px;height:400px;background:radial-gradient(circle,rgba(249,115,22,.08),transparent 70%);pointer-events:none}
@@ -184,7 +184,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .guarantee-box h2{font-size:clamp(28px,4vw,42px);font-weight:900;letter-spacing:-1px;margin-bottom:16px}
 .guarantee-box p{color:var(--muted);font-size:16px;line-height:1.7;max-width:500px;margin:0 auto 32px}
 
-/* ── CTA FINAL ── */
+/* ────── CTA FINAL ────── */
 .cta-final{background:var(--orange);padding:120px 0;text-align:center;position:relative;overflow:hidden}
 .cta-final::before{content:'';position:absolute;top:-100px;left:-100px;width:400px;height:400px;background:rgba(255,255,255,.08);border-radius:50%}
 .cta-final::after{content:'';position:absolute;bottom:-100px;right:-100px;width:500px;height:500px;background:rgba(0,0,0,.08);border-radius:50%}
@@ -193,7 +193,7 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .cta-final .btn{background:#fff;color:var(--orange);font-size:18px;padding:20px 52px;position:relative;z-index:1}
 .cta-final .btn:hover{background:#f9f9f9;box-shadow:0 16px 48px rgba(0,0,0,.2)}
 
-/* ── REFERENCES ── */
+/* ────── REFERENCES ────── */
 .references{background:#050505;border-top:1px solid #111;padding:56px 0}
 .ref-toggle{max-width:860px;margin:0 auto}
 .ref-toggle summary{cursor:pointer;font-size:12px;color:#444;font-weight:600;letter-spacing:.8px;text-transform:uppercase;user-select:none;list-style:none;display:flex;align-items:center;gap:8px;transition:color .2s}
@@ -207,10 +207,10 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(20px);border-bottom
 .ref-card a:hover{text-decoration:underline}
 .ref-desc{color:#444;font-size:12px;margin-top:3px}
 
-/* ── FOOTER ── */
+/* ────── FOOTER ────── */
 footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align:center;color:#333;font-size:13px}
 
-/* ── RESPONSIVE ── */
+/* ────── RESPONSIVE ────── */
 @media(max-width:1024px){
   .pricing-grid{grid-template-columns:1fr;max-width:420px}
   .price-card.featured{transform:none}
@@ -292,7 +292,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
   <div class="hero-bg2"></div>
   <div class="hero-content">
     <div class="tag hero-eyebrow">🇧🇷 Feito para barbearias brasileiras</div>
-    <h1>Sua barbearia com a<br/><em>agenda sempre cheia.</em></h1>
+    <h1>Sua barbearia com a<br/><em>agenda cheia Todo Dia.</em></h1>
     <p class="hero-sub">O único app de agendamento que é 100% da sua barbearia — com o seu nome, sua marca, e sem mensalidade para sempre.</p>
     <div class="hero-ctas">
       <a href="#teste" class="btn btn-lg">Começar teste gratuito →</a>
@@ -433,7 +433,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
         <div class="tag">🔁 Follow-up automático</div>
         <h2>O dinheiro que está dormindo<br/><span class="orange">na sua lista de clientes</span></h2>
         <p>No mercado imobiliário, o follow-up é responsável por <strong style="color:var(--text)">40 a 50% de todas as vendas fechadas</strong>. Em barbearias, o cenário é ainda mais favorável — o cliente já conhece você, já confiou uma vez, e só precisa ser lembrado.</p>
-        <p>O problema: <strong style="color:var(--text)">99% das barbearias não fazem nenhum tipo de follow-up.</strong> Isso significa que seus clientes que foram poucas vezes estão esquecendo que sua barbearia existe — e indo para o concorrente.</p>
+        <p>O problema: <strong style="color:var(--text)">99% das barbearias não fazem nenhum tipo de follow-up.</strong> Isso significa que seus clientes que foram poucas vezes estão esquecendo que sua barbearia existe — e indo para o concorrente.
         <ul class="followup-list">
           <li><span class="arr">→</span>IA identifica clientes que sumiram e envia mensagem automática</li>
           <li><span class="arr">→</span>Reativa clientes inativos com oferta personalizada</li>
@@ -468,7 +468,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
       <div class="feat-card reveal stagger-1"><div class="feat-icon-wrap">📅</div><h3>Agendamento Online</h3><p>Clientes agendam pelo celular a qualquer hora. Sem telefonema, sem vai-e-vem no WhatsApp.</p></div>
       <div class="feat-card reveal stagger-2"><div class="feat-icon-wrap">💬</div><h3>Confirmação via WhatsApp</h3><p>Um clique e todos os clientes do dia recebem confirmação automática.</p></div>
       <div class="feat-card reveal stagger-3"><div class="feat-icon-wrap">⏰</div><h3>Lembrete Automático</h3><p>Lembrete enviado automaticamente horas antes do horário. Reduz faltas em até 40%.</p></div>
-      <div class="feat-card reveal stagger-4"><div class="feat-icon-wrap">🎯</div><h3>IA de Reativação</h3><p>A IA identifica clientes que foram poucas vezes e envia mensagem automática para preencher sua agenda.</p></div>
+      <div class="feat-card reveal stagger-4"><div class="feat-icon-wrap">💇</div><h3>IA de Reativação</h3><p>A IA identifica clientes que foram poucas vezes e envia mensagem automática para preencher sua agenda.</p></div>
       <div class="feat-card reveal stagger-1"><div class="feat-icon-wrap">⭐</div><h3>Programa de Fidelidade</h3><p>Pontos, recompensas e cashback que fazem o cliente preferir sempre a sua barbearia.</p></div>
       <div class="feat-card reveal stagger-2"><div class="feat-icon-wrap">📢</div><h3>Promoções e Novidades</h3><p>Envie campanhas direto para sua base de clientes com poucos cliques.</p></div>
       <div class="feat-card reveal stagger-3"><div class="feat-icon-wrap">📊</div><h3>Relatórios Gerenciais</h3><p>Veja quanto cada barbeiro faturou, quais horários têm mais faltas e onde está o dinheiro.</p></div>
@@ -513,7 +513,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
         <span class="gicon">🛡️</span>
         <h2>Teste <span class="orange">grátis</span> por 7 dias</h2>
         <p>Sem cartão de crédito. Sem compromisso. Configure o app da sua barbearia hoje e veja na prática o que acontece com a sua agenda. Se não gostar, é só cancelar — sem burocracia.</p>
-        <a href="https://wa.me/5517XXXXXXXXX?text=Quero+testar+o+seubarbeiro.app" class="btn btn-lg">Falar com a equipe e começar →</a>
+        <a href="https://wa.me/5517991582289?text=Quero+testar+o+seubarbeiro.app+por+7+Dias+Gr%C3%A1tis!" class="btn btn-lg">Falar com a equipe e começar →</a>
       </div>
     </div>
   </div>
@@ -524,7 +524,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
   <div class="container">
     <h2 class="reveal">Sua concorrência já está<br/>digitalizando. E você?</h2>
     <p class="reveal">Cada semana sem agendamento online são clientes que você está deixando ir para quem tem. O teste é gratuito — o risco é zero.</p>
-    <a href="https://wa.me/5517XXXXXXXXX?text=Quero+testar+o+seubarbeiro.app" class="btn reveal">Quero testar agora →</a>
+    <a href="https://wa.me/5517991582289?text=Quero+testar+o+seubarbeiro.app+por+7+Dias+Gr%C3%A1tis!" class="btn reveal">Quero testar agora →</a>
   </div>
 </section>
 
@@ -540,7 +540,7 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
         <div class="ref-card"><div class="ref-cat">Receita de clientes recorrentes</div><a href="https://wifitalents.com/customer-experience-in-the-hair-industry-statistics/" target="_blank">WiFiTalents — Customer Experience in the Hair Industry 2026</a><div class="ref-desc">Clientes recorrentes representam 42% da base mas geram 80% da receita total.</div></div>
         <div class="ref-card"><div class="ref-cat">Retenção de clientes e lucratividade</div><a href="https://hbr.org/2014/10/the-value-of-keeping-the-right-customers" target="_blank">Harvard Business Review — The Value of Keeping the Right Customers</a><div class="ref-desc">Aumentar a retenção em 5% pode elevar o lucro em 25% a 95% (Bain & Company).</div></div>
         <div class="ref-card"><div class="ref-cat">Mercado de apps para barbearias</div><a href="https://market.us/report/barber-booking-apps-market/" target="_blank">Market.us — Barber Booking Apps Market Size & CAGR 15.4%</a><div class="ref-desc">Mercado global vai de US$427M em 2024 para US$1,7B em 2034.</div></div>
-        <div class="ref-card"><div class="ref-cat">Follow-up e vendas</div><a href="https://reev.co/estatisticas-de-vendas/" target="_blank">Reev — 84 Estatísticas de Vendas</a><div class="ref-desc">80% das negociações bem-sucedidas exigem ao menos 5 follow-ups. Analogia dos 40–50% baseada no mercado imobiliário brasileiro.</div></div>
+        <div class="ref-card"><div class="ref-cat">Follow-up e vendas</div><a href="https://reev.co/estatisticas-de-vendas/" target="_blank">Reev — 84 Estatísticas de Vendas</a><div class="ref-desc">80% das negociações bem-sucedidas exigem ao menos 5 follow-ups. Analogia dos 40–50% baseada no mercado imobiliário brasileiro.
         <div class="ref-card"><div class="ref-cat">Lembretes automáticos — dados adicionais</div><a href="https://smartsmssolutions.com/resources/blog/business/appointment-reminder" target="_blank">SmartSMS Solutions — Appointment Reminders Complete Guide 2025</a><div class="ref-desc">Negócios com lembretes automáticos reduzem faltas em 30–60% nos primeiros 3 meses.</div></div>
       </div>
     </details>
@@ -554,13 +554,13 @@ footer{background:#030303;border-top:1px solid #0f0f0f;padding:32px 0;text-align
 </footer>
 
 <script>
-// ── NAV scroll ──
+// ────── NAV scroll ──────
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 40);
 }, { passive: true });
 
-// ── INTERSECTION OBSERVER (scroll reveal) ──
+// ────── INTERSECTION OBSERVER (scroll reveal) ──────
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -578,7 +578,7 @@ document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale')
 // Also observe stat nums directly
 document.querySelectorAll('[data-target]').forEach(el => observer.observe(el));
 
-// ── COUNTER ANIMATION ──
+// ────── COUNTER ANIMATION ──────
 function animateCounter(el) {
   if (el._counted) return;
   el._counted = true;
@@ -598,7 +598,7 @@ function animateCounter(el) {
   requestAnimationFrame(update);
 }
 
-// ── PARTICLE CANVAS ──
+// ────── PARTICLE CANVAS ──────
 const canvas = document.getElementById('particles');
 const ctx = canvas.getContext('2d');
 let particles = [], W, H;
@@ -660,7 +660,7 @@ function animate() {
 }
 animate();
 
-// ── SMOOTH HOVER on cards (desktop only) ──
+// ────── SMOOTH HOVER on cards (desktop only) ──────
 const isTouchDevice = window.matchMedia('(hover: none)').matches;
 if (!isTouchDevice) {
   document.querySelectorAll('.feat-card, .research-card, .problem-card').forEach(card => {
@@ -678,152 +678,7 @@ if (!isTouchDevice) {
   });
 }
 
-// ── REDUCE PARTICLES on mobile ──
-if (window.innerWidth < 640) {
-  particles.length = 0;
-  for (let i = 0; i < 30; i++) particles.push(new Particle());
-}
-</script>
-</body>
-</html>
-class="ref-cat">Lembretes automáticos — dados adicionais</div><a href="https://smartsmssolutions.com/resources/blog/business/appointment-reminder" target="_blank">SmartSMS Solutions — Appointment Reminders Complete Guide 2025</a><div class="ref-desc">Negócios com lembretes automáticos reduzem faltas em 30–60% nos primeiros 3 meses.</div></div>
-      </div>
-    </details>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p>© 2025 seubarbeiro.app — Todos os direitos reservados</p>
-  </div>
-</footer>
-
-<script>
-// ── NAV scroll ──
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
-}, { passive: true });
-
-// ── INTERSECTION OBSERVER (scroll reveal) ──
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      // trigger counter if needed
-      const nums = entry.target.querySelectorAll ? entry.target.querySelectorAll('[data-target]') : [];
-      nums.forEach(animateCounter);
-      if (entry.target.dataset.target) animateCounter(entry.target);
-    }
-  });
-}, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
-
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
-
-// Also observe stat nums directly
-document.querySelectorAll('[data-target]').forEach(el => observer.observe(el));
-
-// ── COUNTER ANIMATION ──
-function animateCounter(el) {
-  if (el._counted) return;
-  el._counted = true;
-  const target = parseInt(el.dataset.target);
-  const prefix = el.dataset.prefix || '';
-  const suffix = el.dataset.suffix || '';
-  const duration = 1800;
-  const start = performance.now();
-  function update(now) {
-    const elapsed = now - start;
-    const progress = Math.min(elapsed / duration, 1);
-    const ease = 1 - Math.pow(1 - progress, 4);
-    const current = Math.round(ease * target);
-    el.textContent = prefix + current + suffix;
-    if (progress < 1) requestAnimationFrame(update);
-  }
-  requestAnimationFrame(update);
-}
-
-// ── PARTICLE CANVAS ──
-const canvas = document.getElementById('particles');
-const ctx = canvas.getContext('2d');
-let particles = [], W, H;
-
-function resize() {
-  W = canvas.width = canvas.offsetWidth;
-  H = canvas.height = canvas.offsetHeight;
-}
-resize();
-window.addEventListener('resize', resize, { passive: true });
-
-class Particle {
-  constructor() { this.reset(); }
-  reset() {
-    this.x = Math.random() * W;
-    this.y = Math.random() * H;
-    this.vx = (Math.random() - .5) * .3;
-    this.vy = (Math.random() - .5) * .3;
-    this.r = Math.random() * 1.5 + .5;
-    this.alpha = Math.random() * .4 + .1;
-  }
-  update() {
-    this.x += this.vx; this.y += this.vy;
-    if (this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.reset();
-  }
-  draw() {
-    ctx.beginPath();
-    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(249,115,22,${this.alpha})`;
-    ctx.fill();
-  }
-}
-
-for (let i = 0; i < 80; i++) particles.push(new Particle());
-
-function drawLines() {
-  for (let i = 0; i < particles.length; i++) {
-    for (let j = i + 1; j < particles.length; j++) {
-      const dx = particles[i].x - particles[j].x;
-      const dy = particles[i].y - particles[j].y;
-      const dist = Math.sqrt(dx*dx + dy*dy);
-      if (dist < 120) {
-        ctx.beginPath();
-        ctx.moveTo(particles[i].x, particles[i].y);
-        ctx.lineTo(particles[j].x, particles[j].y);
-        ctx.strokeStyle = `rgba(249,115,22,${.08 * (1 - dist/120)})`;
-        ctx.lineWidth = .5;
-        ctx.stroke();
-      }
-    }
-  }
-}
-
-function animate() {
-  ctx.clearRect(0, 0, W, H);
-  particles.forEach(p => { p.update(); p.draw(); });
-  drawLines();
-  requestAnimationFrame(animate);
-}
-animate();
-
-// ── SMOOTH HOVER on cards (desktop only) ──
-const isTouchDevice = window.matchMedia('(hover: none)').matches;
-if (!isTouchDevice) {
-  document.querySelectorAll('.feat-card, .research-card, .problem-card').forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width - .5) * 8;
-      const y = ((e.clientY - rect.top) / rect.height - .5) * 8;
-      card.style.transform = `translateY(-5px) rotateX(${-y}deg) rotateY(${x}deg)`;
-      card.style.transition = 'transform .1s';
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-      card.style.transition = 'all .3s';
-    });
-  });
-}
-
-// ── REDUCE PARTICLES on mobile ──
+// ────── REDUCE PARTICLES on mobile ──────
 if (window.innerWidth < 640) {
   particles.length = 0;
   for (let i = 0; i < 30; i++) particles.push(new Particle());
